@@ -1,0 +1,72 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding-bottom: 60px;
+    font-family:sans-serif;
+    background: rgb(126, 134, 139);
+}
+
+header {
+    background: rgb(134, 95, 134);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+}
+
+nav a:hover {
+    background: gold;
+    color: black;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    margin: 30px;
+}
+
+.contact-card {
+    background: rgb(134, 95, 134);
+    color: white;
+    max-width: 720px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    font-size: 20px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: rgb(187, 118, 187);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .contact-card {
+        margin: 20px;
+        padding: 18px;
+    }
+}
+body{
+    zoom: 90%;
+}
