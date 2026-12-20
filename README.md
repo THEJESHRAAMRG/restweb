@@ -212,8 +212,6 @@ menu.html
         </div>
     </main>
 
-    <footer>R G THEJESH RAAM &copy; 26018315</footer>
-
 </body>
 </html>
 
@@ -579,10 +577,10 @@ body{
 ```
 
 ## OUTPUT:
-![alt text](<Screenshot (51).png>)
-![alt text](<Screenshot (52).png>)
-![alt text](<Screenshot (53).png>)
-![alt text](<Screenshot (54).png>)
+![alt text](<Screenshot (55).png>)
+![alt text](<Screenshot (56).png>)
+![alt text](<Screenshot (57).png>)
+![alt text](<Screenshot (58).png>)
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
